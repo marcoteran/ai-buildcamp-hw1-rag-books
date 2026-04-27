@@ -1,0 +1,19 @@
+[project]
+name = "ai-buildcamp-hw1-rag-books"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "gitsource>=0.0.4",
+    "ipykernel>=7.2.0",
+    "markitdown[pdf]>=0.1.5",
+    "minsearch>=0.0.10",
+    "nbconvert>=7.17.1",
+    "notebook>=7.5.5",
+    "openai>=2.32.0",
+    "pandas>=3.0.2",
+    "pydantic>=2.13.3",
+    "python-dotenv>=1.2.2",
+    "requests>=2.33.1",
+]

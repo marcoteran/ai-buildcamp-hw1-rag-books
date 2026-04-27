@@ -1,0 +1,6 @@
+.env
+.venv/
+books/
+books_text/
+__pycache__/
+.ipynb_checkpoints/
